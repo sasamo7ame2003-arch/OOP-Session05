@@ -28,33 +28,57 @@ namespace OOP_Session05
             #region Question2
 
             //a) What is a Shallow Copy?
-            Shallow Copy creates a new object and copies all fields. Value types are copied by value, while reference types share the same referenced objects
+            //  Shallow Copy creates a new object and copies all fields. Value types are copied by value, while reference types share the same referenced objects
 
-           // b) What is a Deep Copy?
+            // // b) What is a Deep Copy?
 
-            Deep Copy creates a new object and independent copies of all nested objects
+            //  Deep Copy creates a new object and independent copies of all nested objects
 
-            //c) What happens to reference-type members when a Shallow Copy is created?
+            //  //c) What happens to reference-type members when a Shallow Copy is created?
 
-            Shallow Copy creates a new object, but both objects share the same nested objects
+            //  Shallow Copy creates a new object, but both objects share the same nested objects
 
-          //d) What happens to reference-type members when a Deep Copy is created?
+            ////d) What happens to reference-type members when a Deep Copy is created?
 
 
-            It creates a new object and new independent nested objects. Changes made to the copy do not affect the original object
+            //  It creates a new object and new independent nested objects. Changes made to the copy do not affect the original object
 
-            //e) Give one situation where Deep Copy would be safer than Shallow Copy.
+            //  //e) Give one situation where Deep Copy would be safer than Shallow Copy.
 
-            I have a Customer object that contains:
-             Name
-             Address
-             Balance
-            I want to create a copy of the customer and modify its data without affecting the original customer
+            //  I have a Customer object that contains:
+            //   Name
+            //   Address
+            //   Balance
+            //  I want to create a copy of the customer and modify its data without affecting the original customer
 
-            Therefore => you should use Deep Copy
+            //  Therefore => you should use Deep Copy
 
             #endregion
 
-        }
+
+            #region Question3
+
+            // a) What is a static field, and how is it different from an instance field ?
+
+            Static Field: Belongs to the class, and one copy is shared among all objects
+            Instance Field: Belongs to each object, and each object has its own separate copy
+
+            //b) What is a static method? Can a static method directly access instance members?
+
+
+            Static members belong to the class not to any instance
+            static method cannot directly access instance members
+
+            //c) What is a static constructor, and when is it executed?
+
+            A Static Constructor is a special constructor declared using the static keyword It is executed only once, automatically, before the class is used for the first time
+           // d) What is a static class? Can you create an object from a static class?
+         a static class is a class declared using the static keyword.You cannot create an object from a static class
+             #endregion
+}
+ 
+        
     }
 }
+
+
