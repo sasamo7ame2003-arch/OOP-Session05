@@ -80,27 +80,46 @@ namespace OOP_Session05
 
             //a) What is an Extension Method?
 
-             add a new method to an existing type without modifying the original type or creating a new derived type
+            //   add a new method to an existing type without modifying the original type or creating a new derived type
 
-            //b) What keyword must be used in the first parameter of an extension method?
+            //  //b) What keyword must be used in the first parameter of an extension method?
 
 
-            The first parameter must use the this
+            //  The first parameter must use the this
 
-          //  c) Where must an extension method be declared?
+            ////  c) Where must an extension method be declared?
 
-            extension method must be declared inside a static class.
+            //  extension method must be declared inside a static class.
 
-            //Can not an exception method access private members of the class?
+            //  //Can not an exception method access private members of the class?
 
-            An extension method cannot access private members of the class.
+            //  An extension method cannot access private members of the class.
+            #endregion
+
+            #region Quesyion5
+
+            //a) What is a Partial Class?
+
+
+            Partial Class allows to split the definition of one class into multiple parts.
+            Each part can be in a different file.During compilation, the compiler combines all parts and treats them as one class
             #endregion
 
 
-        }
+            //b) Why would a developer split one class into multiple files?
 
+            To organize large classes across multiple files, separate generated code from custom code, and improve maintainability and readability
+
+          //c) What is a Partial Method?
+
+            A Partial Method is a method declaration without an implementation in one part of a partial class. It can be optionally implemented in another part of the same partial class
+
+           //d) What happens if a declared partial method has no implementation?
+
+
+           The compiler removes the method declaration and all its calls during compilation, and no compilation error occurs.
+       }
 
     }
 }
-
 
